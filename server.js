@@ -73,6 +73,9 @@ Soru: ${message}
 app.use(express.static("public"));
 
 
-app.listen(3000, () =>
-  console.log("🔥 Hayalet Mentör (Gemini) API 3000 portunda çalışıyor")
-);
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log("🔥 Hayalet Mentör (Gemini) API " + PORT + " portunda çalışıyor");
+});
+
